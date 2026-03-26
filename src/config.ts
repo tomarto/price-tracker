@@ -4,7 +4,7 @@
 
 export const TRACKER_CONFIG = {
   // URL del producto a monitorear
-  productUrl: process.env.PRODUCT_URL,
+  productUrl: process.env.PRODUCT_URL || 'https://www.liverpool.com.mx/tienda/pdp/cama-florencia-artex-de-madera-roble/1182817472?skuid=1182817472',
   
   // Selector del botón a clickear
   buttonSelector: 'button[data-skuid="1182441984"]',
@@ -14,10 +14,10 @@ export const TRACKER_CONFIG = {
   
   // Configuración de Email
   email: {
-    from: process.env.GMAIL_USER,
-    to: process.env.GMAIL_RECIPIENT,
+    from: process.env.GMAIL_USER || 'tracker@example.com',
+    to: process.env.GMAIL_RECIPIENT || 'tracker@example.com',
     // Lee desde variable de ambiente: GMAIL_PASSWORD
-    password: process.env.GMAIL_PASSWORD,
+    password: process.env.GMAIL_PASSWORD || 'P422w0rd',
     service: 'gmail'
   },
   

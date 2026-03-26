@@ -1,37 +1,32 @@
 {
   "name": "price-tracking",
-  "version": "0.0.0",
+  "version": "1.0.0",
+  "description": "Monitorea el precio de un producto en Liverpool y envía alertas por email",
+  "main": "dist/price-tracker.js",
   "scripts": {
-    "ng": "ng",
-    "start": "ng serve",
-    "build": "ng build",
-    "watch": "ng build --watch --configuration development",
-    "test": "ng test"
+    "build": "tsc -p tsconfig.price-tracker.json",
+    "start": "node dist/price-tracker.js",
+    "dev": "ts-node -P tsconfig.price-tracker.json src/price-tracker.ts"
   },
-  "private": true,
+  "keywords": [
+    "price-tracking",
+    "puppeteer",
+    "web-scraping",
+    "email-notifications"
+  ],
+  "author": "",
+  "license": "MIT",
   "dependencies": {
-    "@angular/common": "^19.2.0",
-    "@angular/compiler": "^19.2.0",
-    "@angular/core": "^19.2.0",
-    "@angular/forms": "^19.2.0",
-    "@angular/platform-browser": "^19.2.0",
-    "@angular/platform-browser-dynamic": "^19.2.0",
-    "@angular/router": "^19.2.0",
-    "rxjs": "~7.8.0",
-    "tslib": "^2.3.0",
-    "zone.js": "~0.15.0"
+    "node-cron": "^3.0.0",
+    "nodemailer": "^6.9.0",
+    "puppeteer": "^24.15.0"
   },
   "devDependencies": {
-    "@angular-devkit/build-angular": "^19.2.22",
-    "@angular/cli": "^19.2.22",
-    "@angular/compiler-cli": "^19.2.0",
-    "@types/jasmine": "~5.1.0",
-    "jasmine-core": "~5.6.0",
-    "karma": "~6.4.0",
-    "karma-chrome-launcher": "~3.2.0",
-    "karma-coverage": "~2.2.0",
-    "karma-jasmine": "~5.1.0",
-    "karma-jasmine-html-reporter": "~2.1.0",
+    "@types/node": "^20.0.0",
+    "@types/node-cron": "^3.0.0",
+    "@types/nodemailer": "^6.4.0",
+    "ts-node": "^10.9.0",
     "typescript": "~5.7.2"
   }
 }
+
